@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+PyMuPDF
+chromadb
+sentence-transformers
+numpy
+langchain-groq
